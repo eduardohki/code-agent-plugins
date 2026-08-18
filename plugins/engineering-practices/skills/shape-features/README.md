@@ -2,6 +2,21 @@
 
 A Claude Code skill that guides anyone involved in defining software features toward producing effective, testable, deliverable requirements.
 
+## Install
+
+Ships in the `engineering-practices` plugin of the [runlevel0 marketplace](https://github.com/eduardohki/code-agent-plugins):
+
+```sh
+/plugin marketplace add eduardohki/code-agent-plugins
+/plugin install engineering-practices@runlevel0
+```
+
+For other coding agents (OpenCode, Pi, etc.), install through the `skills` CLI:
+
+```sh
+npx skills add eduardohki/code-agent-plugins
+```
+
 ## Why this skill exists
 
 Most software problems aren't coding problems. They're requirements problems. Work gets built to the wrong spec, reworked after delivery, or abandoned mid-flight because the requirements were vague, too large, untestable, or understood differently by different people.
