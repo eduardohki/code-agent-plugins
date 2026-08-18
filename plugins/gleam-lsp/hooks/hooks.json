@@ -1,0 +1,16 @@
+{
+  "description": "Warn on session start when the gleam binary is missing",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/detect.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

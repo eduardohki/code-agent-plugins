@@ -9,15 +9,18 @@ Personal Claude Code plugin marketplace, also consumable by the `skills` CLI too
 | Plugin | Description |
 | --- | --- |
 | [`engineering-practices`](./plugins/engineering-practices) | Skills covering software engineering practices like requirements, BDD, work decomposition, and delivery flow. |
+| [`gleam-lsp`](./plugins/gleam-lsp) | Gleam language server for code intelligence, diagnostics, and refactoring. |
 
 ## Install in Claude Code
 
-Add this repo as a marketplace and install a plugin from it:
+Add this repo as a marketplace, then install any plugin from the table above:
 
 ```sh
 /plugin marketplace add eduardohki/code-agent-plugins
-/plugin install engineering-practices@runlevel0
+/plugin install <plugin>@runlevel0
 ```
+
+Or run `/plugin` to browse and install interactively.
 
 ## Use with the `skills` CLI
 

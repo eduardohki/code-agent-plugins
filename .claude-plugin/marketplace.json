@@ -11,6 +11,13 @@
       "source": "./plugins/engineering-practices",
       "category": "development",
       "license": "MIT"
+    },
+    {
+      "name": "gleam-lsp",
+      "description": "Gleam language server for code intelligence, diagnostics, and refactoring.",
+      "source": "./plugins/gleam-lsp",
+      "category": "development",
+      "license": "MIT"
     }
   ]
 }
