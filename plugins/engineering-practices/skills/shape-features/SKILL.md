@@ -1,12 +1,12 @@
 ---
 name: shape-features
 description: >-
-  Use when a user needs to produce, audit, or learn about software
-  requirements - writing user stories, defining acceptance criteria,
-  creating feature specs, turning meeting notes / PRDs / Jira or Linear
-  tickets into actionable stories, auditing or refining a backlog,
-  asking about BDD, story slicing, and vertical slicing, or structuring
-  requirements as input for AI code generation.
+  This skill should be used when a user needs to produce, audit, or
+  learn about software requirements - writing user stories, defining
+  acceptance criteria, creating feature specs, turning meeting notes /
+  PRDs / Jira or Linear tickets into actionable stories, auditing or
+  refining a backlog, asking about BDD, story slicing, and vertical
+  slicing, or structuring requirements as input for AI code generation.
 ---
 
 # Shape Features
