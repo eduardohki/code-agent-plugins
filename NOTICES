@@ -12,3 +12,16 @@ licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
 * Source:  https://github.com/devopsdojoconsortium/dojoconsortium.org
 * Docs:    https://dojoconsortium.org/docs/
 * License: https://creativecommons.org/licenses/by/4.0/
+
+## gleam-idioms skill
+
+Location: `plugins/gleam-dev/skills/gleam-idioms/`
+
+Adapted from the Gleam documentation page "Conventions, patterns and
+anti-patterns", licensed under the Apache License 2.0. The content was
+condensed, restructured into quick-reference tables and reference files,
+and reworded; the rules and code examples derive from the original.
+
+* Source:  https://github.com/gleam-lang/website
+* Docs:    https://gleam.run/documentation/conventions-patterns-and-anti-patterns/
+* License: https://www.apache.org/licenses/LICENSE-2.0

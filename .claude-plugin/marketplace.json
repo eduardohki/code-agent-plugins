@@ -18,6 +18,13 @@
       "source": "./plugins/gleam-lsp",
       "category": "development",
       "license": "MIT"
+    },
+    {
+      "name": "gleam-dev",
+      "description": "Skills for writing idiomatic Gleam, covering the official conventions, patterns, and anti-patterns.",
+      "source": "./plugins/gleam-dev",
+      "category": "development",
+      "license": "MIT"
     }
   ]
 }

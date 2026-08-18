@@ -1,0 +1,13 @@
+{
+  "name": "gleam-dev",
+  "version": "0.1.0",
+  "description": "Skills for writing idiomatic Gleam, covering the official conventions, patterns, and anti-patterns.",
+  "keywords": ["gleam", "idioms", "conventions", "patterns", "anti-patterns"],
+  "homepage": "https://github.com/eduardohki/code-agent-plugins",
+  "repository": "https://github.com/eduardohki/code-agent-plugins",
+  "license": "MIT",
+  "author": {
+    "name": "Eduardo Hernacki",
+    "email": "services@runlevel0.me"
+  }
+}

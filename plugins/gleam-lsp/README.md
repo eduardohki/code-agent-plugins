@@ -16,3 +16,5 @@ Requires [Gleam](https://gleam.run/getting-started/installing/) on your `PATH`, 
 ## Notes
 
 The server resolves modules and dependencies from `gleam.toml`, so open Claude Code at the root of a Gleam project.
+
+Pairs with [`gleam-dev`](../gleam-dev) for skills on writing idiomatic Gleam.
