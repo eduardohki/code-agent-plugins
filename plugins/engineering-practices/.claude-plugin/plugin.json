@@ -1,8 +1,8 @@
 {
   "name": "engineering-practices",
-  "version": "0.3.2",
-  "description": "Skills covering software engineering practices like requirements, BDD, work decomposition, and delivery flow.",
-  "keywords": ["requirements", "bdd", "user-stories", "story-slicing", "engineering-practices"],
+  "version": "0.4.0",
+  "description": "Skills covering software engineering practices like requirements, BDD, property-based testing, work decomposition, and delivery flow.",
+  "keywords": ["requirements", "bdd", "user-stories", "story-slicing", "property-based-testing", "engineering-practices"],
   "homepage": "https://github.com/eduardohki/code-agent-plugins",
   "repository": "https://github.com/eduardohki/code-agent-plugins",
   "license": "MIT",

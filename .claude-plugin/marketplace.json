@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "engineering-practices",
-      "description": "Skills covering software engineering practices like requirements, BDD, work decomposition, and delivery flow.",
+      "description": "Skills covering software engineering practices like requirements, BDD, property-based testing, work decomposition, and delivery flow.",
       "source": "./plugins/engineering-practices",
       "category": "development",
       "license": "MIT"

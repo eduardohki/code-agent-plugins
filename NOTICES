@@ -25,3 +25,42 @@ and reworded; the rules and code examples derive from the original.
 * Source:  https://github.com/gleam-lang/website
 * Docs:    https://gleam.run/documentation/conventions-patterns-and-anti-patterns/
 * License: https://www.apache.org/licenses/LICENSE-2.0
+
+## property-based-testing skill
+
+Location: `plugins/engineering-practices/skills/property-based-testing/`
+
+Draws on the works below. Their ideas are restated in original wording and no
+text is reproduced. The names of the property categories and the term
+"Enterprise Developer From Hell" are Scott Wlaschin's. The examples in the
+references (addition, sorting, list reversal, string splitting, Roman numerals,
+the Dollar type, run-length encoding) come from his series, with short code
+snippets adapted from it; the worked example's domain types follow his card
+game.
+
+Scott Wlaschin, "Property-based testing" series:
+
+* Source:  https://fsharpforfunandprofit.com/series/property-based-testing/
+* License: text copyright (c) 2012-2021 Scott Wlaschin; code under the MIT
+           License (https://fsharpforfunandprofit.com/about/license/)
+
+Scott Wlaschin, card game domain from the "Domain Modeling Made Functional"
+talks, reused in references/worked-example.md:
+
+* Source:  https://gist.github.com/swlaschin/0842d1da6d4749fc4e3f
+
+John Hughes, "How to Specify It! A Guide to Writing Properties of Pure Functions"
+(Trends in Functional Programming, LNCS 12053, 2020) and "Experiences with
+QuickCheck: Testing the Hard Stuff and Staying Sane" (LNCS 9600, 2016). The kinds
+of property, the binary search tree, queue, ticket dispenser and dets examples,
+and the reported measurements are summarized from these papers:
+
+* Source:  https://research.chalmers.se/publication/517894/file/517894_Fulltext.pdf
+* Source:  https://doi.org/10.1007/978-3-319-30936-1_9
+
+David R. MacIver, "What is property based testing?" (May 2016):
+
+* Source:  https://hypothesis.works/articles/what-is-property-based-testing/
+* Repo:    https://github.com/HypothesisWorks/hypothesis/blob/master/website/content/2016-05-13-what-is-property-based-testing.md
+* License: the repository is released under the Mozilla Public License 2.0
+           (https://mozilla.org/MPL/2.0/); the article carries no separate license
