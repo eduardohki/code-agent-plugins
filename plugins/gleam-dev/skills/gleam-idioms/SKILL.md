@@ -1,6 +1,14 @@
 ---
 name: gleam-idioms
-description: This skill should be used when writing, reviewing, or refactoring Gleam code, or when editing any `.gleam` file: deciding whether a function should return Result, naming a module or conversion function, modeling data with custom types instead of bools/optional fields, organizing modules and package namespaces, or designing an SDK/API client (sans-io) or a builder. Also use when asked "is this idiomatic Gleam?", "review my Gleam code", or "how should I name this module?". Covers the official Gleam conventions, patterns, and anti-patterns guide; not Gleam syntax or language basics.
+description: >-
+  This skill should be used when writing, reviewing, or refactoring Gleam
+  code, or when editing any `.gleam` file: deciding whether a function should
+  return Result, naming a module or conversion function, modeling data with
+  custom types instead of bools/optional fields, organizing modules and
+  package namespaces, or designing an SDK/API client (sans-io) or a builder.
+  Also use when asked "is this idiomatic Gleam?", "review my Gleam code", or
+  "how should I name this module?". Covers the official Gleam conventions,
+  patterns, and anti-patterns guide; not Gleam syntax or language basics.
 paths:
   - "**/*.gleam"
 ---
